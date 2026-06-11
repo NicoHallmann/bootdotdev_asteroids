@@ -23,7 +23,11 @@ def main():
                 return
 
         screen.fill("black")
+
+        # player 
+        player.update(dt)
         player.draw(screen)
+        
         pygame.display.flip()
 
         # 60 FPS limit
